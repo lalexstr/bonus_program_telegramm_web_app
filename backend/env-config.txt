@@ -1,0 +1,10 @@
+# Скопируйте содержимое в файл backend/.env
+
+NODE_ENV=development
+PORT=3000
+BOT_TOKEN=your_telegram_bot_token_here
+DB_PATH=./database.sqlite
+
+# CORS настройки - добавьте сюда URL фронтенда после запуска localhost.run
+# Формат: http://localhost:5173,https://your-frontend-url.localhost.run,https://t.me
+ALLOWED_ORIGINS=http://localhost:5173,https://t.me 
